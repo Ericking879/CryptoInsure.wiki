@@ -1,11 +1,11 @@
-### **BINANCE MASTERCLASS AFRICAN EDITION (Group 28)**
+# **BINANCE MASTERCLASS AFRICAN EDITION (Group 28)**
 
-PROJECT TYPE: INSURANCE
+**PROJECT TYPE: INSURANCE**
 
-PRODUCT NAME: CRYPTOINSURE
+**PRODUCT NAME: CRYPTOINSURE**
 
-                                                        
-TEAM MEMBERS
+                                                  
+## **TEAM MEMBERS**
 
 1. Eric Udo Ejike
 2. John Michael Statheros 
